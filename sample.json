@@ -1,0 +1,16 @@
+[
+    {
+        "id": "intro_01",
+        "speaker": "Hero",
+        "text": "Where am I? This place looks ancient."
+    },
+    {
+        "id": "intro_02",
+        "speaker": "Mysterious Voice",
+        "text": "Welcome, traveler. You have entered the Chamber of Echoes."
+    },
+    {
+        "id": "menu_start",
+        "text": "Start Game"
+    }
+]
